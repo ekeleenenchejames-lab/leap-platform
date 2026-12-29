@@ -1,0 +1,22 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+terraform.tfvars
+*.tfplan
+tfplan
+# Ansible
+ansible/inventory/hosts.ini
+ansible/group_vars/sonarqube/vault.yml.decrypted
+*.retry
+# Secret values files
+*.secret.yaml
+# Keys and env files
+*.pem
+*.key
+.env
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
